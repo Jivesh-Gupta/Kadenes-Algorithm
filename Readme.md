@@ -12,4 +12,6 @@ This algorithm is widely used in **Data Structures & Algorithms (DSA)** and is a
 Given an integer array `arr[]`, find the **maximum possible sum** of any contiguous subarray.
 
 ### Example
-Input:
+Input: arr = {-2, 1, -3, 4, -1, 2, 1, -5, 4}
+
+Output: 6
